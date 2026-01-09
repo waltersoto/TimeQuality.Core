@@ -4,7 +4,7 @@ A lightweight, dependency-free .NET library for evaluating time synchronization 
 
 ## Overview
 
-TimeQuality.Core answers one specific question: **"Given a stream of time offset measurements, is my time synchronization stable and good enough — right now?"**
+TimeQuality.Core answers one specific question: **"Given a stream of time offset measurements, is my time synchronization stable and good enough - right now?"**
 
 The library ingests timestamped offset samples, computes drift, jitter, and key statistics, then emits a deterministic health snapshot suitable for monitoring, testing, and analysis.
 
