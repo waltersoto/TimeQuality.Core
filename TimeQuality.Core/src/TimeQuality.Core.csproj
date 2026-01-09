@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    
+    <!-- Package metadata -->
+    <PackageId>TimeQuality.Core</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Walter M. Soto Reyes</Authors>
+    <Company>Walter M. Soto Reyes</Company>
+    <Description>A lightweight, dependency-free .NET library for evaluating time synchronization quality. Ingests timestamped offset samples and computes drift, jitter, and key statistics, then emits a deterministic health snapshot suitable for monitoring, testing, and analysis.</Description>
+    <Copyright>Copyright (c) 2026 Walter M. Soto Reyes</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/waltersoto/TimeQuality.Core</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/waltersoto/TimeQuality.Core</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>timing;ptp;white-rabbit;ntp;synchronization;metrics;drift;jitter</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    
+    <!-- Generate XML documentation -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="TimeQuality.Core.Tests" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/TimeQuality.Core.csproj" />
+  <Project Path="tests/TimeQuality.Core.Tests/TimeQuality.Core.Tests.csproj" />
+</Solution>
